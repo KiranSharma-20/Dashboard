@@ -1,8 +1,63 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Dashboard App
 
-## Getting Started
+A modern dashboard built with Next.js, React, Tailwind CSS, and reusable UI components.
 
-First, run the development server:
+## Overview
+
+This project is a dashboard layout with:
+
+- chart components for analytics and trends
+- a transaction/activity card list
+- todo list component
+- responsive sidebar navigation
+- theme support using system/dark mode
+- a payments page and user management pages
+
+## Features
+
+- Next.js 16 app router
+- React 19 with TypeScript
+- Tailwind CSS v4 styling
+- ShadCN-inspired UI components
+- Recharts for chart rendering
+- Theme provider and sidebar state persistence via cookies
+- Accessible and responsive dashboard layout
+
+## Project structure
+
+- `app/`
+  - `layout.tsx` — root layout using global fonts, theme provider, sidebar provider, and navigation
+  - `page.tsx` — dashboard home page with charts and cards
+  - `payments/` — payments page UI
+  - `users/` — users list and profile pages
+- `components/`
+  - `AppAreaChart/`, `AppBarChart/`, `AppLineChart/`, `AppPieChart/` — chart widgets
+  - `AppSideBar/` — dashboard sidebar navigation
+  - `Navbar/` — top navigation bar
+  - `CardList/` — transaction and content cards
+  - `AppTodoList/` — todo list panel
+  - `UserEdit/` — user edit page
+  - `ui/` — shared UI components and primitives
+- `lib/`
+  - `utils.ts` — utility helpers
+- `public/asset/` — public assets
+
+## Routes
+
+- `/` — dashboard home page with charts, cards, and todos
+- `/payments` — payments table and billing overview
+- `/users` — users list page
+- `/users/[username]` — dynamic profile page for individual users
+
+## Setup
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Run the development server:
 
 ```bash
 npm run dev
@@ -13,8 +68,6 @@ pnpm dev
 # or
 bun dev
 ```
-
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
 You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
 
@@ -28,9 +81,3 @@ To learn more about Next.js, take a look at the following resources:
 - [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
 
 You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
