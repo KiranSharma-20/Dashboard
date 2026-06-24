@@ -7,7 +7,6 @@ import { Popover, PopoverContent, PopoverTrigger } from "../ui/popover";
 import { Button } from "../ui/button";
 import { useState } from "react";
 import { format } from "date-fns";
-import { Calender } from "lucide-react";
 import { Calendar } from "@/components/ui/calendar";
 
 export default function AppTodoList() {

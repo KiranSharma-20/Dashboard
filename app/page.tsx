@@ -1,9 +1,8 @@
-import AppAreaChart from "@/components/AppAreaChart/page";
-import AppBarChart from "@/components/AppBarChart/page";
-import AppPieChart from "@/components/AppPieChart/page";
-import AppTodoList from "@/components/AppTodoList/page";
-import CardList from "@/components/CardList/page";
-import Image from "next/image";
+import AppAreaChart from "@/components/AppAreaChart/AppAreaChart";
+import AppBarChart from "@/components/AppBarChart/AppBarChart";
+import AppPieChart from "@/components/AppPieChart/AppPieChart";
+import AppTodoList from "@/components/AppTodoList/AppTodoList";
+import CardList from "@/components/CardList/CardList";
 
 export default function Home() {
   return (

@@ -1,6 +1,6 @@
-import CardList from "@/components/CardList/page";
+import CardList from "@/components/CardList/CardList";
 import { Badge } from "@/components/ui/badge";
-import EditUser from "@/components/UserEdit/page";
+import EditUser from "@/components/UserEdit/UserEdit";
 
 import {
   Breadcrumb,
@@ -30,7 +30,7 @@ import {
   SheetTrigger,
 } from "@/components/ui/sheet";
 import { BadgeCheck, Candy, Citrus, ShieldCheck } from "lucide-react";
-import AppLineChart from "@/components/AppLineChart/page";
+import AppLineChart from "@/components/AppLineChart/AppLineChart";
 import Image from "next/image";
 
 export default function SingleUser() {

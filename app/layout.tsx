@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
-import AppSideBar from "@/components/AppSideBar/page";
-import Navbar from "@/components/Navbar/page";
+import AppSideBar from "@/components/AppSideBar/AppSideBar";
+import Navbar from "@/components/Navbar/Navbar";
 import { ThemeProvider } from "@/components/theme-provider";
 import { SidebarProvider } from "@/components/ui/sidebar";
 import { cookies } from "next/headers";
